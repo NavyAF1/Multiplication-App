@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="main.js"></script>
+    <title>Math App</title>
+  </head>
+  <body>
+    <div class="main" id="main">
+      <h1 id="title">Math Practice App</h1>
+      <p id="timer"></p>
+      <div id="setup" class="setup-container">
+        <h3>Set Your Range</h3>
+        <div class="setup-inputs">
+          <label for="maxInput">Max:</label>
+          <input type="number" id="maxInput" value="12" />
+        </div>          
+        <label>This will determine the max value the multiplication facts go up to</label>
+        <h3 id="instru">Press Enter to Start</h3>
+      </div>
+      <p id="question"></p>
+      <input type="number" id="answer" autocomplete="false" name="hidden" />
+      <p id="counter"></p>
+      <div id="solution"></div>
+    </div>
+    <div id="score"></div>
+  </body>
+</html>
